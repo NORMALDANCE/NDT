@@ -195,7 +195,7 @@
     "helmet": "^8.0.0",
     "input-otp": "^1.4.2",
     "ioredis": "^5.8.1",
-    "isomorphic-dompurify": "^2.16.0",
+    "isomorphic-dompurify": "^2.31.0",
     "jsonwebtoken": "^9.0.0",
     "logform": "^2.7.0",
     "lucide-react": "^0.544.0",
