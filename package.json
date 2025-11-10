@@ -243,7 +243,7 @@
     "@storybook/addon-a11y": "^8.6.14",
     "@storybook/addon-essentials": "^8.6.14",
     "@storybook/addon-interactions": "^8.6.14",
-    "@storybook/nextjs": "^9.1.13",
+    "@storybook/nextjs": "^10.0.4",
     "@storybook/test": "^8.6.14",
     "@tailwindcss/postcss": "^4.1.15",
     "@testing-library/jest-dom": "^6.9.1",
